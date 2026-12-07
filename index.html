@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MALAK Objects — objets d'écriture qui ont une âme.">
+  <title>MALAK Objects — Write your own world</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topline">
+    <span>CASABLANCA / MOROCCO</span>
+    <span>OBJECTS FOR THE ART OF WRITING</span>
+    <span>EST. MMXXVI</span>
+  </div>
+
+  <header class="header">
+    <a href="#home" class="wordmark">M<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#shop">SHOP <i>01</i></a>
+      <a href="#story">THE MANIFESTO <i>02</i></a>
+      <a href="#details">THE DETAILS <i>03</i></a>
+    </nav>
+
+    <button class="bag-trigger" id="openCart">
+      YOUR BAG <span id="bagCount">00</span><b>↗</b>
+    </button>
+
+    <button class="menu-trigger" id="menuToggle">☰</button>
+  </header>
+
+  <main id="home">
+
+    <section class="hero">
+      <div class="hero-index">
+        <span>01</span>
+        <span class="vertical">A NEW WAY TO WRITE</span>
+      </div>
+
+      <div class="hero-copy">
+        <p class="micro-label">
+          <span class="pulse"></span>
+          NOT JUST A PEN. A POINT OF VIEW.
+        </p>
+
+        <h1>Make your<br>mark<span class="pink-dot">.</span></h1>
+
+        <div class="hero-lower">
+          <p>
+            For the thoughts that matter.<br>
+            For the pages not yet written.<br>
+            For a world in your own handwriting.
+          </p>
+
+          <a href="#shop" class="circle-link">
+            <span>EXPLORE<br>THE OBJECTS</span>
+            <b>↘</b>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="stage-orbit orbit-a"></div>
+        <div class="stage-orbit orbit-b"></div>
+        <div class="stage-sun"></div>
+
+        <div class="stage-word">
+          MALAK<br><em>objects</em>
+        </div>
+
+        <div class="big-pen">
+          <span class="pen-finial"></span>
+          <span class="pen-cap"></span>
+          <span class="pen-ring"></span>
+          <span class="pen-barrel"></span>
+          <span class="pen-nib"></span>
+        </div>
+
+        <div class="stage-side-note">
+          NO. 001 — THE SIGNATURE SERIES
+        </div>
+
+        <div class="stage-star star-one">✳</div>
+        <div class="stage-star star-two">✦</div>
+      </div>
+
+      <div class="hero-foot">
+        <span>DESIGNED TO BE HELD.</span>
+        <span>MADE TO BE REMEMBERED. ↓</span>
+      </div>
+    </section>
+
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>WRITE YOUR OWN WORLD</span><b>✳</b>
+        <span>WRITE YOUR OWN WORLD</span><b>✳</b>
+        <span>WRITE YOUR OWN WORLD</span><b>✳</b>
+        <span>WRITE YOUR OWN WORLD</span><b>✳</b>
+      </div>
+    </div>
+
+    <section class="shop-section" id="shop">
+
+      <div class="shop-top">
+        <div>
+          <p class="section-kicker">THE OBJECT LIBRARY / 2026</p>
+          <h2>Choose your<br><em>character.</em></h2>
+        </div>
+
+        <div class="shop-note">
+          <span class="hand-star">✳</span>
+          <p>
+            Each object has its own mood.<br>
+            Which one feels like you?
+          </p>
+        </div>
+      </div>
+
+      <div class="shop-controls">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">ALL OBJECTS <sup>06</sup></button>
+          <button class="filter" data-filter="Bold">BOLD</button>
+          <button class="filter" data-filter="Soft">SOFT</button>
+          <button class="filter" data-filter="Classic">CLASSIC</button>
+        </div>
+
+        <span class="result-count" id="resultCount">06 OBJECTS</span>
+      </div>
+
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="manifesto" id="story">
+      <div class="manifesto-left">
+        <p class="section-kicker">A SMALL MANIFESTO / 001</p>
+
+        <div class="manifesto-big">
+          Less<br>
+          scrolling.<br>
+          <em>More</em><br>
+          scribbling<span>.</span>
+        </div>
+
+        <div class="manifesto-seal">
+          M<br><small>EST. 26</small>
+        </div>
+      </div>
+
+      <div class="manifesto-right">
+        <div class="manifesto-art">
+          <div class="art-paper">
+            <span class="paper-line">Ideas don't wait</span>
+            <span class="paper-script">for perfect<br>moments.</span>
+            <span class="paper-sign">— MALAK</span>
+          </div>
+          <span class="art-stamp">THINK<br>ON PAPER</span>
+        </div>
+
+        <p class="manifesto-copy">
+          We believe a pen can change the way a thought feels.
+          MALAK is a little universe of expressive writing objects —
+          selected for their shape, their colour, their weight,
+          and the feeling they leave behind.
+        </p>
+
+        <a class="underlink" href="#details">
+          THIS IS OUR POINT OF VIEW <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="details-section" id="details">
+      <div class="details-heading">
+        <p class="section-kicker">THE MALAK DIFFERENCE</p>
+        <h2>Small details.<br><em>Big feelings.</em></h2>
+      </div>
+
+      <div class="detail-list">
+        <article>
+          <span>01 / FORM</span>
+          <div>
+            <h3>A shape worth keeping.</h3>
+            <p>Sculptural silhouettes that look as good on your desk as they feel in your hand.</p>
+          </div>
+          <b>↗</b>
+        </article>
+
+        <article>
+          <span>02 / COLOUR</span>
+          <div>
+            <h3>Never just another shade.</h3>
+            <p>Unexpected tones, soft contrasts and finishes with a little personality.</p>
+          </div>
+          <b>↗</b>
+        </article>
+
+        <article>
+          <span>03 / FEELING</span>
+          <div>
+            <h3>Your thoughts, in style.</h3>
+            <p>For journal pages, big plans, tiny notes and everything in between.</p>
+          </div>
+          <b>↗</b>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="section-kicker">YOUR NEXT CHAPTER STARTS HERE</p>
+      <h2>Leave a little<br><em>ink magic.</em></h2>
+      <a href="#shop" class="closing-button">
+        FIND YOUR PEN <span>↗</span>
+      </a>
+      <div class="closing-doodle">M<span>.</span></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="footer-logo">MALAK<span>®</span></a>
+    <p>Objects for the art of writing.</p>
+
+    <div class="footer-right">
+      <a href="mailto:hello@malak-objects.com">SAY HELLO ↗</a>
+      <span>CASABLANCA · MOROCCO</span>
+      <span>© MALAK 2026</span>
+    </div>
+  </footer>
+
+  <div class="shade" id="shade"></div>
+
+  <aside class="cart" id="cart" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <p class="section-kicker">YOUR SELECTION</p>
+        <h2>Your bag<span id="cartCount">(00)</span></h2>
+      </div>
+      <button id="closeCart">×</button>
+    </div>
+
+    <div class="cart-lines" id="cartLines">
+      <p class="empty">Nothing in here yet.<br>Let's change that.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div>
+        <span>SUBTOTAL</span>
+        <strong id="cartTotal">0 DH</strong>
+      </div>
+      <button id="checkout">CONTINUE <b>↗</b></button>
+      <small>Demo shop — online payment is not connected yet.</small>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
